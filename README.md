@@ -58,6 +58,7 @@
 | 项目 | 简介 | 标签 |
 | :--- | :--- | :--- |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)（[Fork 备份](https://github.com/bassnova42/marketingskills)） | 面向 AI 编程 Agent（Claude Code、Cursor、Codex 等）的开源营销技能包，覆盖转化率优化（CRO）、文案撰写、SEO、数据分析与增长工程等系统化工作流。 | `AI Skills` `Marketing` `SEO` `CRO` |
+| [noobnooc/searchkeep](https://github.com/noobnooc/searchkeep)（[Fork 备份](https://github.com/bassnova42/searchkeep)） | 部署在自己 Cloudflare 账号（Workers + D1）的自托管 SEO 与 GEO 搜索数据分析工具，聚合 GSC、Bing、Cloudflare、App Store 与 Google Play 数据，突破 16 个月历史限制并支持 MCP 查询。 | `SEO` `GEO` `Cloudflare` `MCP` |
 
 ## 客服、邮件与社区运营
 
