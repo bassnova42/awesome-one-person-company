@@ -57,7 +57,7 @@
 
 | 项目 | 简介 | 标签 |
 | :--- | :--- | :--- |
-<!-- 示例：| [owner/repo](https://github.com/owner/repo) | 一句话说明核心功能 | `Growth` | -->
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)（[Fork 备份](https://github.com/bassnova42/marketingskills)） | 面向 AI 编程 Agent（Claude Code、Cursor、Codex 等）的开源营销技能包，覆盖转化率优化（CRO）、文案撰写、SEO、数据分析与增长工程等系统化工作流。 | `AI Skills` `Marketing` `SEO` `CRO` |
 
 ## 客服、邮件与社区运营
 
