@@ -98,7 +98,7 @@
 
 | 项目 | 简介 | 标签 |
 | :--- | :--- | :--- |
-<!-- 示例：| [owner/repo](https://github.com/owner/repo) | 一句话说明核心功能 | `Guide` | -->
+| [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) | 独立创始人打造的 AI 创业产品精选目录，只收录自筹资金、种子前和天使轮阶段的产品，适合一人公司寻找灵感、调研赛道与对标竞品。 | `Startups` `Research` |
 
 ---
 
